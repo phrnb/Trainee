@@ -1,3 +1,6 @@
+
+![c8715164-0898-4172-8bc5-548ad554b90b](https://github.com/user-attachments/assets/6bfdd86e-1795-459b-b25a-33f21da33fdf)
+
 Задание 1
 <img width="1725" height="1295" alt="image" src="https://github.com/user-attachments/assets/5bad3e84-9fa6-4696-bc75-e809f1080577" />
 
